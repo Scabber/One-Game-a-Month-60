@@ -1,0 +1,4 @@
+repository "OGAM60/OGAM60@60204@cloud"
+  path "/"
+    br "/main"
+    co "/main"

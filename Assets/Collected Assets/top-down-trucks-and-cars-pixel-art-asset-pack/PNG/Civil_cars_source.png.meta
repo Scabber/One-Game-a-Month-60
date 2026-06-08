@@ -1,0 +1,7683 @@
+fileFormatVersion: 2
+guid: 66645465bd4308d49be8f9081051a1aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1938967645812244502
+    second: Civil_cars_source_0
+  - first:
+      213: 5012734919242548070
+    second: Civil_cars_source_1
+  - first:
+      213: -4143905846888453297
+    second: Civil_cars_source_2
+  - first:
+      213: 6586372128152188592
+    second: Civil_cars_source_3
+  - first:
+      213: 5129679012991520112
+    second: Civil_cars_source_4
+  - first:
+      213: -9042243178852239570
+    second: Civil_cars_source_5
+  - first:
+      213: -3485098345651737266
+    second: Civil_cars_source_6
+  - first:
+      213: 7589013312185196321
+    second: Civil_cars_source_7
+  - first:
+      213: -6049262670641302506
+    second: Civil_cars_source_8
+  - first:
+      213: -6764844708876965534
+    second: Civil_cars_source_9
+  - first:
+      213: 4949359684208823118
+    second: Civil_cars_source_10
+  - first:
+      213: 8992926247251237398
+    second: Civil_cars_source_11
+  - first:
+      213: -1705047011671673865
+    second: Civil_cars_source_12
+  - first:
+      213: -1047092734011911050
+    second: Civil_cars_source_13
+  - first:
+      213: 6388734940969930
+    second: Civil_cars_source_14
+  - first:
+      213: -3964166282407960765
+    second: Civil_cars_source_15
+  - first:
+      213: -6305520950743362753
+    second: Civil_cars_source_16
+  - first:
+      213: 6490520578611350592
+    second: Civil_cars_source_17
+  - first:
+      213: 7732738290273827706
+    second: Civil_cars_source_18
+  - first:
+      213: -2580067552422847812
+    second: Civil_cars_source_19
+  - first:
+      213: 7435621486417532286
+    second: Civil_cars_source_20
+  - first:
+      213: 4394134063134980755
+    second: Civil_cars_source_21
+  - first:
+      213: 6646405697819088466
+    second: Civil_cars_source_22
+  - first:
+      213: 7031825311736335134
+    second: Civil_cars_source_23
+  - first:
+      213: 8636392146512658683
+    second: Civil_cars_source_24
+  - first:
+      213: 6746536940246905016
+    second: Civil_cars_source_25
+  - first:
+      213: -2184088717594328228
+    second: Civil_cars_source_26
+  - first:
+      213: 8287087534344881026
+    second: Civil_cars_source_27
+  - first:
+      213: -7459820644861100360
+    second: Civil_cars_source_28
+  - first:
+      213: 8695482142394391043
+    second: Civil_cars_source_29
+  - first:
+      213: -8946963997825508716
+    second: Civil_cars_source_30
+  - first:
+      213: -6471399622483626301
+    second: Civil_cars_source_31
+  - first:
+      213: -3046856040945568792
+    second: Civil_cars_source_32
+  - first:
+      213: 8939067026932139485
+    second: Civil_cars_source_33
+  - first:
+      213: 2401776860351309966
+    second: Civil_cars_source_34
+  - first:
+      213: 2943382281339112829
+    second: Civil_cars_source_35
+  - first:
+      213: -5476847881539067235
+    second: Civil_cars_source_36
+  - first:
+      213: 2177811285452917469
+    second: Civil_cars_source_37
+  - first:
+      213: 770082384272578164
+    second: Civil_cars_source_38
+  - first:
+      213: 5996701890283131028
+    second: Civil_cars_source_39
+  - first:
+      213: -1756593703490240357
+    second: Civil_cars_source_40
+  - first:
+      213: -6611810060449519508
+    second: Civil_cars_source_41
+  - first:
+      213: -6587242817240113117
+    second: Civil_cars_source_42
+  - first:
+      213: 6047671086773099793
+    second: Civil_cars_source_43
+  - first:
+      213: 6572081972013760236
+    second: Civil_cars_source_44
+  - first:
+      213: -7445611540480247680
+    second: Civil_cars_source_45
+  - first:
+      213: -4509311631888378698
+    second: Civil_cars_source_46
+  - first:
+      213: -969846780338439425
+    second: Civil_cars_source_47
+  - first:
+      213: 3456957092885057993
+    second: Civil_cars_source_48
+  - first:
+      213: -8443681586391940793
+    second: Civil_cars_source_49
+  - first:
+      213: 5976947499955674950
+    second: Civil_cars_source_50
+  - first:
+      213: 1775073536079238894
+    second: Civil_cars_source_51
+  - first:
+      213: 7054233705399996209
+    second: Civil_cars_source_52
+  - first:
+      213: 7221994574300883139
+    second: Civil_cars_source_53
+  - first:
+      213: 1975633394346966579
+    second: Civil_cars_source_54
+  - first:
+      213: 1651418318756326081
+    second: Civil_cars_source_55
+  - first:
+      213: -781470440635932794
+    second: Civil_cars_source_56
+  - first:
+      213: 5128486325843787108
+    second: Civil_cars_source_57
+  - first:
+      213: -5244145911798864800
+    second: Civil_cars_source_58
+  - first:
+      213: 5706605082040297956
+    second: Civil_cars_source_59
+  - first:
+      213: 4941881163747615455
+    second: Civil_cars_source_60
+  - first:
+      213: 2487794183497075135
+    second: Civil_cars_source_61
+  - first:
+      213: -3384905989710895433
+    second: Civil_cars_source_62
+  - first:
+      213: -8132356046469413867
+    second: Civil_cars_source_63
+  - first:
+      213: 1557619668462041041
+    second: Civil_cars_source_64
+  - first:
+      213: -1544033217613935235
+    second: Civil_cars_source_65
+  - first:
+      213: -3789406471474600801
+    second: Civil_cars_source_66
+  - first:
+      213: -1934082810964978029
+    second: Civil_cars_source_67
+  - first:
+      213: -83292461729886661
+    second: Civil_cars_source_68
+  - first:
+      213: 3048263537541704427
+    second: Civil_cars_source_69
+  - first:
+      213: 1278932944147839610
+    second: Civil_cars_source_70
+  - first:
+      213: 3933677165733637939
+    second: Civil_cars_source_71
+  - first:
+      213: -8265725303855095023
+    second: Civil_cars_source_72
+  - first:
+      213: 2715797948076865610
+    second: Civil_cars_source_73
+  - first:
+      213: -3183552952158152776
+    second: Civil_cars_source_74
+  - first:
+      213: 7177026821928405316
+    second: Civil_cars_source_75
+  - first:
+      213: 5656965564095572971
+    second: Civil_cars_source_76
+  - first:
+      213: -7098090227417868735
+    second: Civil_cars_source_77
+  - first:
+      213: -6849149413403267790
+    second: Civil_cars_source_78
+  - first:
+      213: -8684652862456688486
+    second: Civil_cars_source_79
+  - first:
+      213: -3253582946311385925
+    second: Civil_cars_source_80
+  - first:
+      213: 9210820817444882915
+    second: Civil_cars_source_81
+  - first:
+      213: -2962471574875135652
+    second: Civil_cars_source_82
+  - first:
+      213: 5230070836983764846
+    second: Civil_cars_source_83
+  - first:
+      213: -6477840857921374619
+    second: Civil_cars_source_84
+  - first:
+      213: 5964018532190822220
+    second: Civil_cars_source_85
+  - first:
+      213: -8029906125131955980
+    second: Civil_cars_source_86
+  - first:
+      213: 4710688102682864368
+    second: Civil_cars_source_87
+  - first:
+      213: -3138281925686774518
+    second: Civil_cars_source_88
+  - first:
+      213: -8732088296960876075
+    second: Civil_cars_source_89
+  - first:
+      213: 5605801589955998382
+    second: Civil_cars_source_90
+  - first:
+      213: 1276511580009953141
+    second: Civil_cars_source_91
+  - first:
+      213: -897136031669018556
+    second: Civil_cars_source_92
+  - first:
+      213: 3823744115483776865
+    second: Civil_cars_source_93
+  - first:
+      213: -253111871615768494
+    second: Civil_cars_source_94
+  - first:
+      213: -2058974752419073070
+    second: Civil_cars_source_95
+  - first:
+      213: 8236478692247279154
+    second: Civil_cars_source_96
+  - first:
+      213: -6691954062176796064
+    second: Civil_cars_source_97
+  - first:
+      213: 2651814579458733567
+    second: Civil_cars_source_98
+  - first:
+      213: -4052753836391723158
+    second: Civil_cars_source_99
+  - first:
+      213: -384577733252420063
+    second: Civil_cars_source_100
+  - first:
+      213: -2380597280629695154
+    second: Civil_cars_source_101
+  - first:
+      213: 4839288597852489583
+    second: Civil_cars_source_102
+  - first:
+      213: 6994082707141530628
+    second: Civil_cars_source_103
+  - first:
+      213: 6543551164371669378
+    second: Civil_cars_source_104
+  - first:
+      213: 1384354629721362258
+    second: Civil_cars_source_105
+  - first:
+      213: 3179709120671267174
+    second: Civil_cars_source_106
+  - first:
+      213: -7441640127200296897
+    second: Civil_cars_source_107
+  - first:
+      213: -2664159135702833615
+    second: Civil_cars_source_108
+  - first:
+      213: -4499894478522668100
+    second: Civil_cars_source_109
+  - first:
+      213: 5369298363664225341
+    second: Civil_cars_source_110
+  - first:
+      213: 7221422811749180578
+    second: Civil_cars_source_111
+  - first:
+      213: 9139218774597110244
+    second: Civil_cars_source_112
+  - first:
+      213: 1146277978088137970
+    second: Civil_cars_source_113
+  - first:
+      213: 7927300645619948914
+    second: Civil_cars_source_114
+  - first:
+      213: -4483487434957385474
+    second: Civil_cars_source_115
+  - first:
+      213: -527386798273855919
+    second: Civil_cars_source_116
+  - first:
+      213: 6352234881236374038
+    second: Civil_cars_source_117
+  - first:
+      213: 6868752766187228544
+    second: Civil_cars_source_118
+  - first:
+      213: 3807958307503550155
+    second: Civil_cars_source_119
+  - first:
+      213: 2511725147164113682
+    second: Civil_cars_source_120
+  - first:
+      213: -5389883154093693849
+    second: Civil_cars_source_121
+  - first:
+      213: -1586031821182363771
+    second: Civil_cars_source_122
+  - first:
+      213: 3051510656358844967
+    second: Civil_cars_source_123
+  - first:
+      213: -7984067003852769942
+    second: Civil_cars_source_124
+  - first:
+      213: 5704588919026843415
+    second: Civil_cars_source_125
+  - first:
+      213: 5493691704150724710
+    second: Civil_cars_source_126
+  - first:
+      213: 6674489965896716742
+    second: Civil_cars_source_127
+  - first:
+      213: -1928811223004073031
+    second: Civil_cars_source_128
+  - first:
+      213: 6157649796221113540
+    second: Civil_cars_source_129
+  - first:
+      213: -7873927660412191188
+    second: Civil_cars_source_130
+  - first:
+      213: -7679103108563711693
+    second: Civil_cars_source_131
+  - first:
+      213: -8806651266647765927
+    second: Civil_cars_source_132
+  - first:
+      213: 3626486503839430718
+    second: Civil_cars_source_133
+  - first:
+      213: -8843477435623660168
+    second: Civil_cars_source_134
+  - first:
+      213: -6290156889916463196
+    second: Civil_cars_source_135
+  - first:
+      213: 8832137312423540294
+    second: Civil_cars_source_136
+  - first:
+      213: -5226847008343789133
+    second: Civil_cars_source_137
+  - first:
+      213: -2652423810383746290
+    second: Civil_cars_source_138
+  - first:
+      213: -3914250017665452458
+    second: Civil_cars_source_139
+  - first:
+      213: 2054793839865006893
+    second: Civil_cars_source_140
+  - first:
+      213: 31937632990260576
+    second: Civil_cars_source_141
+  - first:
+      213: -1482702777119249796
+    second: Civil_cars_source_142
+  - first:
+      213: 8937014519455683146
+    second: Civil_cars_source_143
+  - first:
+      213: 2059676205306626352
+    second: Civil_cars_source_144
+  - first:
+      213: -5846790636951856122
+    second: Civil_cars_source_145
+  - first:
+      213: 1974504246273041291
+    second: Civil_cars_source_146
+  - first:
+      213: -1476877256234544842
+    second: Civil_cars_source_147
+  - first:
+      213: 4782373765774229707
+    second: Civil_cars_source_148
+  - first:
+      213: -5125417966980451610
+    second: Civil_cars_source_149
+  - first:
+      213: -7122829598914908307
+    second: Civil_cars_source_150
+  - first:
+      213: -7227522679099828525
+    second: Civil_cars_source_151
+  - first:
+      213: -4268789493290158143
+    second: Civil_cars_source_152
+  - first:
+      213: 2396723031540389188
+    second: Civil_cars_source_153
+  - first:
+      213: -3529962337320275011
+    second: Civil_cars_source_154
+  - first:
+      213: 2055388498016731810
+    second: Civil_cars_source_155
+  - first:
+      213: 2005113029570899922
+    second: Civil_cars_source_156
+  - first:
+      213: -9144233229777127309
+    second: Civil_cars_source_157
+  - first:
+      213: -5142572962183682195
+    second: Civil_cars_source_158
+  - first:
+      213: -2347240145986677310
+    second: Civil_cars_source_159
+  - first:
+      213: 7510807025830219305
+    second: Civil_cars_source_160
+  - first:
+      213: -2703079800237998404
+    second: Civil_cars_source_161
+  - first:
+      213: 4032794590930124277
+    second: Civil_cars_source_162
+  - first:
+      213: -7200401193430132176
+    second: Civil_cars_source_163
+  - first:
+      213: -9081668564932647727
+    second: Civil_cars_source_164
+  - first:
+      213: 2387519530893566940
+    second: Civil_cars_source_165
+  - first:
+      213: -6591363140479560327
+    second: Civil_cars_source_166
+  - first:
+      213: 3461399510168379993
+    second: Civil_cars_source_167
+  - first:
+      213: 3389914768384386947
+    second: Civil_cars_source_168
+  - first:
+      213: 8578458546841022873
+    second: Civil_cars_source_169
+  - first:
+      213: -8144388576497875547
+    second: Civil_cars_source_170
+  - first:
+      213: 8486863780795886138
+    second: Civil_cars_source_171
+  - first:
+      213: -2092431849311700417
+    second: Civil_cars_source_172
+  - first:
+      213: 5774461583516145988
+    second: Civil_cars_source_173
+  - first:
+      213: -4009302346595773530
+    second: Civil_cars_source_174
+  - first:
+      213: 7741181435323696372
+    second: Civil_cars_source_175
+  - first:
+      213: -3295869383301256449
+    second: Civil_cars_source_176
+  - first:
+      213: -512985083986556972
+    second: Civil_cars_source_177
+  - first:
+      213: -5361178451304481330
+    second: Civil_cars_source_178
+  - first:
+      213: 8083217804227735135
+    second: Civil_cars_source_179
+  - first:
+      213: -9183814088882976056
+    second: Civil_cars_source_180
+  - first:
+      213: 3034109860576467948
+    second: Civil_cars_source_181
+  - first:
+      213: -5479389960602041041
+    second: Civil_cars_source_182
+  - first:
+      213: -9151961652277785187
+    second: Civil_cars_source_183
+  - first:
+      213: -5692102108828359815
+    second: Civil_cars_source_184
+  - first:
+      213: 5258852030655988817
+    second: Civil_cars_source_185
+  - first:
+      213: -2419800277779744759
+    second: Civil_cars_source_186
+  - first:
+      213: -3394573001727053610
+    second: Civil_cars_source_187
+  - first:
+      213: -7918135141886277635
+    second: Civil_cars_source_188
+  - first:
+      213: 8155741420094690808
+    second: Civil_cars_source_189
+  - first:
+      213: 2085063458800805767
+    second: Civil_cars_source_190
+  - first:
+      213: -5370795889799664984
+    second: Civil_cars_source_191
+  - first:
+      213: -5772746513649861384
+    second: Civil_cars_source_192
+  - first:
+      213: 6236826831577556200
+    second: Civil_cars_source_193
+  - first:
+      213: 343575884688028744
+    second: Civil_cars_source_194
+  - first:
+      213: -2470169494245095358
+    second: Civil_cars_source_195
+  - first:
+      213: -9162663135938015489
+    second: Civil_cars_source_196
+  - first:
+      213: -7278360459865132780
+    second: Civil_cars_source_197
+  - first:
+      213: 1995369646226932174
+    second: Civil_cars_source_198
+  - first:
+      213: 1425765542366858190
+    second: Civil_cars_source_199
+  - first:
+      213: 8691416990947631023
+    second: Civil_cars_source_200
+  - first:
+      213: 9128979327758972454
+    second: Civil_cars_source_201
+  - first:
+      213: 6049244307213997449
+    second: Civil_cars_source_202
+  - first:
+      213: 8604612676470273386
+    second: Civil_cars_source_203
+  - first:
+      213: 1563455236984003953
+    second: Civil_cars_source_204
+  - first:
+      213: 5285565736898880804
+    second: Civil_cars_source_205
+  - first:
+      213: -6194620998951508267
+    second: Civil_cars_source_206
+  - first:
+      213: 928320231289289523
+    second: Civil_cars_source_207
+  - first:
+      213: 586304075130688419
+    second: Civil_cars_source_208
+  - first:
+      213: 5091152226008247752
+    second: Civil_cars_source_209
+  - first:
+      213: -6864345595349774921
+    second: Civil_cars_source_210
+  - first:
+      213: -4429147142184456433
+    second: Civil_cars_source_211
+  - first:
+      213: -773895769915250210
+    second: Civil_cars_source_212
+  - first:
+      213: -6529610604003253426
+    second: Civil_cars_source_213
+  - first:
+      213: 6640211251264324218
+    second: Civil_cars_source_214
+  - first:
+      213: 7981282267547148793
+    second: Civil_cars_source_215
+  - first:
+      213: 2550369502732629051
+    second: Civil_cars_source_216
+  - first:
+      213: -4126529163901204744
+    second: Civil_cars_source_217
+  - first:
+      213: 941272441952036754
+    second: Civil_cars_source_218
+  - first:
+      213: -7133366247181408238
+    second: Civil_cars_source_219
+  - first:
+      213: 7650058679834780884
+    second: Civil_cars_source_220
+  - first:
+      213: -4910754609385616726
+    second: Civil_cars_source_221
+  - first:
+      213: -2263424811022205931
+    second: Civil_cars_source_222
+  - first:
+      213: 1621255688450551138
+    second: Civil_cars_source_223
+  - first:
+      213: -4144775191609523087
+    second: Civil_cars_source_224
+  - first:
+      213: -5492857428674839247
+    second: Civil_cars_source_225
+  - first:
+      213: -6294476317612330049
+    second: Civil_cars_source_226
+  - first:
+      213: 2616941266558695041
+    second: Civil_cars_source_227
+  - first:
+      213: -929791165969353282
+    second: Civil_cars_source_228
+  - first:
+      213: -4362433974778343228
+    second: Civil_cars_source_229
+  - first:
+      213: 8815823946591305995
+    second: Civil_cars_source_230
+  - first:
+      213: 7913117935573963752
+    second: Civil_cars_source_231
+  - first:
+      213: -7896622508467489395
+    second: Civil_cars_source_232
+  - first:
+      213: -5190249892101455091
+    second: Civil_cars_source_233
+  - first:
+      213: 7693889127325879162
+    second: Civil_cars_source_234
+  - first:
+      213: -2086220713306883683
+    second: Civil_cars_source_235
+  - first:
+      213: 8726504489620853588
+    second: Civil_cars_source_236
+  - first:
+      213: 2165548062787977137
+    second: Civil_cars_source_237
+  - first:
+      213: 269647519915214578
+    second: Civil_cars_source_238
+  - first:
+      213: -5681574710975824574
+    second: Civil_cars_source_239
+  - first:
+      213: 8675337643749837383
+    second: Civil_cars_source_240
+  - first:
+      213: -4665489208039933147
+    second: Civil_cars_source_241
+  - first:
+      213: -5015552234303624094
+    second: Civil_cars_source_242
+  - first:
+      213: -1467536878231413523
+    second: Civil_cars_source_243
+  - first:
+      213: -2573813584869472551
+    second: Civil_cars_source_244
+  - first:
+      213: 7529703790791382149
+    second: Civil_cars_source_245
+  - first:
+      213: -8944275555164032942
+    second: Civil_cars_source_246
+  - first:
+      213: -6165865587583547357
+    second: Civil_cars_source_247
+  - first:
+      213: -4382996699350828688
+    second: Civil_cars_source_248
+  - first:
+      213: -5045561466012134582
+    second: Civil_cars_source_249
+  - first:
+      213: 9108974340152558989
+    second: Civil_cars_source_250
+  - first:
+      213: -3367494951863276262
+    second: Civil_cars_source_251
+  - first:
+      213: 7169654889062876476
+    second: Civil_cars_source_252
+  - first:
+      213: -3953340352254005407
+    second: Civil_cars_source_253
+  - first:
+      213: -4366159335668464147
+    second: Civil_cars_source_254
+  - first:
+      213: -4833709238683799004
+    second: Civil_cars_source_255
+  - first:
+      213: -6976869578094149223
+    second: Civil_cars_source_256
+  - first:
+      213: 5571440639656302044
+    second: Civil_cars_source_257
+  - first:
+      213: 869899815004029085
+    second: Civil_cars_source_258
+  - first:
+      213: -6775954813940899165
+    second: Civil_cars_source_259
+  - first:
+      213: -1131814053126986319
+    second: Civil_cars_source_260
+  - first:
+      213: 4770210115968928567
+    second: Civil_cars_source_261
+  - first:
+      213: 7533499138857321512
+    second: Civil_cars_source_262
+  - first:
+      213: -6445708044632732172
+    second: Civil_cars_source_263
+  - first:
+      213: 1735873343587960449
+    second: Civil_cars_source_264
+  - first:
+      213: -8909691003009556266
+    second: Civil_cars_source_265
+  - first:
+      213: -8220561730079551417
+    second: Civil_cars_source_266
+  - first:
+      213: 6214292748356334742
+    second: Civil_cars_source_267
+  - first:
+      213: -932537905649338824
+    second: Civil_cars_source_268
+  - first:
+      213: 8476921193485801660
+    second: Civil_cars_source_269
+  - first:
+      213: 6846414104455139263
+    second: Civil_cars_source_270
+  - first:
+      213: -2505348276899488380
+    second: Civil_cars_source_271
+  - first:
+      213: 3371263368550020852
+    second: Civil_cars_source_272
+  - first:
+      213: -290922652794655844
+    second: Civil_cars_source_273
+  - first:
+      213: -8976116375172886850
+    second: Civil_cars_source_274
+  - first:
+      213: 2932547289049502311
+    second: Civil_cars_source_275
+  - first:
+      213: -1503194043942393683
+    second: Civil_cars_source_276
+  - first:
+      213: -3111353466574102038
+    second: Civil_cars_source_277
+  - first:
+      213: 4969399488557195944
+    second: Civil_cars_source_278
+  - first:
+      213: 5924444046356489307
+    second: Civil_cars_source_279
+  - first:
+      213: 822532981629177900
+    second: Civil_cars_source_280
+  - first:
+      213: -6185431268530953792
+    second: Civil_cars_source_281
+  - first:
+      213: 6770750726502060903
+    second: Civil_cars_source_282
+  - first:
+      213: 8042704129417284465
+    second: Civil_cars_source_283
+  - first:
+      213: -5540604374252828357
+    second: Civil_cars_source_284
+  - first:
+      213: -4919688898099400120
+    second: Civil_cars_source_285
+  - first:
+      213: -6624877262951155421
+    second: Civil_cars_source_286
+  - first:
+      213: -810874119425806406
+    second: Civil_cars_source_287
+  - first:
+      213: -761425258596860908
+    second: Civil_cars_source_288
+  - first:
+      213: -7806104816542354404
+    second: Civil_cars_source_289
+  - first:
+      213: 2824612975959749752
+    second: Civil_cars_source_290
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Civil_cars_source_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 4652
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6104d9ffcc898ea10800000000000000
+      internalID: 1938967645812244502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_1
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 4638
+        width: 52
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66306a6b9dfc09540800000000000000
+      internalID: 5012734919242548070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_2
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 4658
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bac8d6693ed76c0800000000000000
+      internalID: -4143905846888453297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 4660
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b67b01fd8e776b50800000000000000
+      internalID: 6586372128152188592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_4
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 4671
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07dc22552e7403740800000000000000
+      internalID: 5129679012991520112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_5
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2730d79cbf738280800000000000000
+      internalID: -9042243178852239570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_6
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d602cf48172afc0800000000000000
+      internalID: -3485098345651737266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_7
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f528c2667915960800000000000000
+      internalID: 7589013312185196321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_8
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614f463c6a3bc0ca0800000000000000
+      internalID: -6049262670641302506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_9
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26925b634917e12a0800000000000000
+      internalID: -6764844708876965534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_10
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b08e2f868afa440800000000000000
+      internalID: 4949359684208823118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_11
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a52ba76ca4dcc70800000000000000
+      internalID: 8992926247251237398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_12
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3f7ffc6c47658e0800000000000000
+      internalID: -1705047011671673865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_13
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 4666
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674d356c4baf771f0800000000000000
+      internalID: -1047092734011911050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_14
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 4542
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb78b44582b61000800000000000000
+      internalID: 6388734940969930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 4542
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f1e7ae4c37cf8c0800000000000000
+      internalID: -3964166282407960765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_16
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 4542
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3398277a1a4e78a0800000000000000
+      internalID: -6305520950743362753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_17
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 4543
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c0e77f316f21a50800000000000000
+      internalID: 6490520578611350592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_18
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 4543
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b35d45184305b60800000000000000
+      internalID: 7732738290273827706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_19
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 4543
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba13591b32c13cd0800000000000000
+      internalID: -2580067552422847812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_20
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 4543
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75dd26a852a03760800000000000000
+      internalID: 7435621486417532286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_21
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 4542
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39aba9836a91bfc30800000000000000
+      internalID: 4394134063134980755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_22
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 4542
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25693ab94c6cc3c50800000000000000
+      internalID: 6646405697819088466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_23
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 4542
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b05a46ddf069160800000000000000
+      internalID: 7031825311736335134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_24
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 4543
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf04cd156e0aad770800000000000000
+      internalID: 8636392146512658683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_25
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 4543
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0b77b3a9380ad50800000000000000
+      internalID: 6746536940246905016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_26
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 4543
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c530ad512ee80b1e0800000000000000
+      internalID: -2184088717594328228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_27
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 4543
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283c133a436a10370800000000000000
+      internalID: 8287087534344881026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_28
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 4410
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bebde6b5a4697890800000000000000
+      internalID: -7459820644861100360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_29
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 4411
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a9b2810fe8ca870800000000000000
+      internalID: 8695482142394391043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_30
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 4411
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ad663a5aff5d380800000000000000
+      internalID: -8946963997825508716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_31
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 4411
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6344e8458f036a0800000000000000
+      internalID: -6471399622483626301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_32
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 4411
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3bfadd29467b5d0800000000000000
+      internalID: -3046856040945568792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_33
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 4410
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd582bb8912fd0c70800000000000000
+      internalID: 8939067026932139485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_34
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 4410
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e882efe4453d45120800000000000000
+      internalID: 2401776860351309966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_35
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 4411
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d8565179ef8d820800000000000000
+      internalID: 2943382281339112829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_36
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 4411
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92630c8ed35ef3b0800000000000000
+      internalID: -5476847881539067235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_37
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 4411
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda024953d3293e10800000000000000
+      internalID: 2177811285452917469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_38
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 4411
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4765a5239d1efaa00800000000000000
+      internalID: 770082384272578164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_39
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 4410
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4905d3ae890983350800000000000000
+      internalID: 5996701890283131028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_40
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 4410
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90c6c065535f97e0800000000000000
+      internalID: -1756593703490240357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_41
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 4410
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c686d88e7c12e34a0800000000000000
+      internalID: -6611810060449519508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_42
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 4278
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320e825fe896594a0800000000000000
+      internalID: -6587242817240113117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_43
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 4278
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dd28dbfc4ade350800000000000000
+      internalID: 6047671086773099793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_44
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 4278
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceef0a0bbb9b43b50800000000000000
+      internalID: 6572081972013760236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_45
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 4279
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0883022a0cfdba890800000000000000
+      internalID: -7445611540480247680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_46
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 4279
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b491cf46f4bb61c0800000000000000
+      internalID: -4509311631888378698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_47
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 4279
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffafe53ed796a82f0800000000000000
+      internalID: -969846780338439425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_48
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 4279
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c15e25092499ff20800000000000000
+      internalID: 3456957092885057993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_49
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 4278
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7410a9e655402da80800000000000000
+      internalID: -8443681586391940793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_50
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 4278
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f5400851262f250800000000000000
+      internalID: 5976947499955674950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_51
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 4278
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee61330f9f352a810800000000000000
+      internalID: 1775073536079238894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_52
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 4279
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f44fc1e2ca5e160800000000000000
+      internalID: 7054233705399996209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_53
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 4279
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8a0033dcda93460800000000000000
+      internalID: 7221994574300883139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_54
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 4279
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e3374da1cda6b10800000000000000
+      internalID: 1975633394346966579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_55
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 4279
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca2b0916340be610800000000000000
+      internalID: 1651418318756326081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_56
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 4147
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f5d6f46c8a725f0800000000000000
+      internalID: -781470440635932794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 4147
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dfd57342b0c2740800000000000000
+      internalID: 5128486325843787108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_58
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 4146
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06469e0f31d0937b0800000000000000
+      internalID: -5244145911798864800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_59
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 4146
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e96374561fe13f40800000000000000
+      internalID: 5706605082040297956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_60
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 4146
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2ee573cb6159440800000000000000
+      internalID: 4941881163747615455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_61
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 4147
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb940a501ab668220800000000000000
+      internalID: 2487794183497075135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_62
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 4147
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6a035bfe56601d0800000000000000
+      internalID: -3384905989710895433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_63
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 4147
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514c0374341142f80800000000000000
+      internalID: -8132356046469413867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_64
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 4147
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d777d9f5d6cd9510800000000000000
+      internalID: 1557619668462041041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_65
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 4147
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dc7be18fd729ae0800000000000000
+      internalID: -1544033217613935235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_66
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 4147
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94a03e24e2596bc0800000000000000
+      internalID: -3789406471474600801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_67
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 4146
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3965e3e3ee1c825e0800000000000000
+      internalID: -1934082810964978029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_68
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 4146
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e4f1682f518def0800000000000000
+      internalID: -83292461729886661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_69
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 4146
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beae2f8798b9d4a20800000000000000
+      internalID: 3048263537541704427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_70
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 4014
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7af9739cbeafb110800000000000000
+      internalID: 1278932944147839610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_71
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 4014
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f6e9c6a8a379630800000000000000
+      internalID: 3933677165733637939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_72
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 4014
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11362cc31ae3a4d80800000000000000
+      internalID: -8265725303855095023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_73
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 4015
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a483bd848d370b520800000000000000
+      internalID: 2715797948076865610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_74
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 4015
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b797fa057fb1d3d0800000000000000
+      internalID: -3183552952158152776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_75
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 4015
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4494e787edbe99360800000000000000
+      internalID: 7177026821928405316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_76
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 4015
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beba88a6534918e40800000000000000
+      internalID: 5656965564095572971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_77
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 4014
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1461613ab848e7d90800000000000000
+      internalID: -7098090227417868735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_78
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 4015
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23de58895eee2f0a0800000000000000
+      internalID: -6849149413403267790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_79
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 4015
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9090bf1c3ae97780800000000000000
+      internalID: -8684652862456688486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_80
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 4015
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc47dd6c83f8d2d0800000000000000
+      internalID: -3253582946311385925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_81
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 4015
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e943918bb863df70800000000000000
+      internalID: 9210820817444882915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_82
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 4014
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51206a6ccf23e6d0800000000000000
+      internalID: -2962471574875135652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_83
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 4014
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e671c8457b1f49840800000000000000
+      internalID: 5230070836983764846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_84
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 3859
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566b5109f061a16a0800000000000000
+      internalID: -6477840857921374619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_85
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3860
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f941d914374c250800000000000000
+      internalID: 5964018532190822220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_86
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 3860
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0c6c76cea009090800000000000000
+      internalID: -8029906125131955980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_87
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 3859
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa22100fd9bf5140800000000000000
+      internalID: 4710688102682864368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_88
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 3860
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05396647359274d0800000000000000
+      internalID: -3138281925686774518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_89
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 3860
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d12d4065f361d680800000000000000
+      internalID: -8732088296960876075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_90
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 3859
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2b5a268decbcd40800000000000000
+      internalID: 5605801589955998382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_91
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 3860
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5777a2ec48417b110800000000000000
+      internalID: 1276511580009953141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_92
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 3860
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4402a2d488bbc83f0800000000000000
+      internalID: -897136031669018556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_93
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 3859
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1679663930ba01530800000000000000
+      internalID: 3823744115483776865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_94
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 3860
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25868e30814cc7cf0800000000000000
+      internalID: -253111871615768494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_95
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 3860
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d330902f5d0d63e0800000000000000
+      internalID: -2058974752419073070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_96
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 3859
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236197b5bb9dd4270800000000000000
+      internalID: 8236478692247279154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_97
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 3860
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06248b66c376123a0800000000000000
+      internalID: -6691954062176796064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_98
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 3728
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5f6d26f432dc420800000000000000
+      internalID: 2651814579458733567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_99
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 3728
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f05c3bbd9b1c7c0800000000000000
+      internalID: -4052753836391723158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_100
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 3727
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ee6f4d694b9aaf0800000000000000
+      internalID: -384577733252420063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_101
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3728
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d5eced26b66fed0800000000000000
+      internalID: -2380597280629695154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_102
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 3728
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f678890175b982340800000000000000
+      internalID: 4839288597852489583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_103
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 3727
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4049fd87a29ff0160800000000000000
+      internalID: 6994082707141530628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_104
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 3728
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28197f16d1d5fca50800000000000000
+      internalID: 6543551164371669378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_105
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 3728
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f85bb7337363310800000000000000
+      internalID: 1384354629721362258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_106
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 3727
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6693ea23998902c20800000000000000
+      internalID: 3179709120671267174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_107
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 3728
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f300fe75bbbf9b890800000000000000
+      internalID: -7441640127200296897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_108
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 3728
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1362253a161070bd0800000000000000
+      internalID: -2664159135702833615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_109
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 3727
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb2ae030d92d81c0800000000000000
+      internalID: -4499894478522668100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_110
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 3728
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34da4bf964938a40800000000000000
+      internalID: 5369298363664225341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_111
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 3728
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4663b59c5a73460800000000000000
+      internalID: 7221422811749180578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_112
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 3603
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e90178cd0705de70800000000000000
+      internalID: 9139218774597110244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_113
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 3600
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4ebc17fb568ef00800000000000000
+      internalID: 1146277978088137970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_114
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 3600
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dd6e1cfed630e60800000000000000
+      internalID: 7927300645619948914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_115
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 3600
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef01074bee377c1c0800000000000000
+      internalID: -4483487434957385474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_116
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 3580
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ef7ad40885ea8f0800000000000000
+      internalID: -527386798273855919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_117
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3604
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61290f908fba72850800000000000000
+      internalID: 6352234881236374038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_118
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 3604
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d4296af36b25f50800000000000000
+      internalID: 6868752766187228544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_119
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 3603
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce2f3eb7e598d430800000000000000
+      internalID: 3807958307503550155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_120
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 3603
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bf122b6b07bd220800000000000000
+      internalID: 2511725147164113682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_121
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 3603
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764226304d94335b0800000000000000
+      internalID: -5389883154093693849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_122
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 3603
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58795f736784df9e0800000000000000
+      internalID: -1586031821182363771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_123
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 3603
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a869c36c4295a20800000000000000
+      internalID: 3051510656358844967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_124
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 3596
+        width: 55
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6530748c55e23190800000000000000
+      internalID: -7984067003852769942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_125
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 3595
+        width: 51
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f793cc565ca2f40800000000000000
+      internalID: 5704588919026843415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_126
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 3471
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6601a638f738d3c40800000000000000
+      internalID: 5493691704150724710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_127
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 3471
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1de22d24d80ac50800000000000000
+      internalID: 6674489965896716742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_128
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 3471
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b33e06796c7b35e0800000000000000
+      internalID: -1928811223004073031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_129
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 3472
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c414037ddd547550800000000000000
+      internalID: 6157649796221113540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_130
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 3472
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e320eb2803ab290800000000000000
+      internalID: -7873927660412191188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_131
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3472
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339467c88685e6590800000000000000
+      internalID: -7679103108563711693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_132
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 3448
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c47b6255d78c580800000000000000
+      internalID: -8806651266647765927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_133
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 3468
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f814e24ed35230800000000000000
+      internalID: 3626486503839430718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_134
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 3468
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87528768028a54580800000000000000
+      internalID: -8843477435623660168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_135
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 3468
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7ad03a2afd4b8a0800000000000000
+      internalID: -6290156889916463196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_136
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 3471
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6467a7a471e029a70800000000000000
+      internalID: 8832137312423540294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_137
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 3471
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1fa54c6528677b0800000000000000
+      internalID: -5226847008343789133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_138
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 3471
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0be94cf892b03bd0800000000000000
+      internalID: -2652423810383746290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_139
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 3471
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656fbf6f85acda9c0800000000000000
+      internalID: -3914250017665452458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_140
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 3340
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b80df4c18148c10800000000000000
+      internalID: 2054793839865006893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_141
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 3340
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de955ab17717000800000000000000
+      internalID: 31937632990260576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_142
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 3339
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a625e0ea16c6be0800000000000000
+      internalID: -1482702777119249796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_143
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 3339
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a421aa8ea57a60c70800000000000000
+      internalID: 8937014519455683146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_144
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 3339
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03140a99890759c10800000000000000
+      internalID: 2059676205306626352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_145
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3339
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c9760b4e60cdea0800000000000000
+      internalID: -5846790636951856122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_146
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 3339
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83ea9e8629d66b10800000000000000
+      internalID: 1974504246273041291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_147
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 3336
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6315945d5f3118be0800000000000000
+      internalID: -1476877256234544842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_148
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 3336
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0ce141a976e5240800000000000000
+      internalID: 4782373765774229707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_149
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 3336
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2b9b0c38bded8b0800000000000000
+      internalID: -5125417966980451610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_150
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 3316
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe909d730a62d90800000000000000
+      internalID: -7122829598914908307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_151
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 3341
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6dc2a9a6ea2bb90800000000000000
+      internalID: -7227522679099828525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_152
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 3340
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c73587a29632c4c0800000000000000
+      internalID: -4268789493290158143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_153
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 3339
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44556f716eed24120800000000000000
+      internalID: 2396723031540389188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_154
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 3184
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3748de4fd030fc0800000000000000
+      internalID: -3529962337320275011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_155
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 3204
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a206b3f2f4368c10800000000000000
+      internalID: 2055388498016731810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_156
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 3204
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfa4164da793db10800000000000000
+      internalID: 2005113029570899922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_157
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 3204
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378bfc36358291180800000000000000
+      internalID: -9144233229777127309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_158
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 3207
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67638d2329e1a8b0800000000000000
+      internalID: -5142572962183682195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_159
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3207
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c59deff58dec6fd0800000000000000
+      internalID: -2347240145986677310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_160
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 3207
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e4e1f223fbb3860800000000000000
+      internalID: 7510807025830219305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_161
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 3207
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbeb7434e3bbc7ad0800000000000000
+      internalID: -2703079800237998404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_162
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 3207
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdb184505d57f730800000000000000
+      internalID: 4032794590930124277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_163
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 3208
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a5c419349031c90800000000000000
+      internalID: -7200401193430132176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_164
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 3208
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4ab539e8e67f180800000000000000
+      internalID: -9081668564932647727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_165
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 3184
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3e73d1d5c222120800000000000000
+      internalID: 2387519530893566940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_166
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 3204
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975dc127526c684a0800000000000000
+      internalID: -6591363140479560327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_167
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 3204
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9522c45e38c590030800000000000000
+      internalID: 3461399510168379993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_168
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 3075
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387e66475856b0f20800000000000000
+      internalID: 3389914768384386947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_169
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 3075
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9917fd4099ecc0770800000000000000
+      internalID: 8578458546841022873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_170
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 3072
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a548119db159fe80800000000000000
+      internalID: -8144388576497875547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_171
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 3072
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aa77fa4a567c570800000000000000
+      internalID: 8486863780795886138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_172
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 3072
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3aff09b15036f2e0800000000000000
+      internalID: -2092431849311700417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_173
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 3052
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4499e9e3732032050800000000000000
+      internalID: 5774461583516145988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_174
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 3076
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3d40a02c81c58c0800000000000000
+      internalID: -4009302346595773530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_175
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 3076
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4415a30833e6b60800000000000000
+      internalID: 7741181435323696372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_176
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 3075
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa2e361248b242d0800000000000000
+      internalID: -3295869383301256449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_177
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 3075
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d748e5b8c281e8f0800000000000000
+      internalID: -512985083986556972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_178
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 3075
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd74807a944995b0800000000000000
+      internalID: -5361178451304481330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_179
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 3075
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e6b1724cb5d2070800000000000000
+      internalID: 8083217804227735135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_180
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 3075
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca07ec7eb98c8080800000000000000
+      internalID: -9183814088882976056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_181
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 3072
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb9b21c7d25b1a20800000000000000
+      internalID: 3034109860576467948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_182
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 2943
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f254974acdb45f3b0800000000000000
+      internalID: -5479389960602041041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_183
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2943
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d4cfdcd53bdf080800000000000000
+      internalID: -9151961652277785187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_184
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 2943
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a8024a479101b0800000000000000
+      internalID: -5692102108828359815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_185
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2944
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154879d2f023bf840800000000000000
+      internalID: 5258852030655988817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_186
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 2944
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908fb8fc7742b6ed0800000000000000
+      internalID: -2419800277779744759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_187
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 2920
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d07de317dd04e0d0800000000000000
+      internalID: -3394573001727053610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_188
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 2940
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7c4506a022d1290800000000000000
+      internalID: -7918135141886277635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_189
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 2940
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f51fa05c930f2170800000000000000
+      internalID: 8155741420094690808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_190
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 2939
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78728fb2b22afec10800000000000000
+      internalID: 2085063458800805767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_191
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 2942
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaec5b08991775b0800000000000000
+      internalID: -5370795889799664984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_192
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 2943
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc768391a513efa0800000000000000
+      internalID: -5772746513649861384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_193
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 2942
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e42ecd85f8ad8650800000000000000
+      internalID: 6236826831577556200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_194
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 2943
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84478306270a4c400800000000000000
+      internalID: 343575884688028744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_195
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 2943
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248c388bee138bdd0800000000000000
+      internalID: -2470169494245095358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_196
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2788
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe09d97c6ea7d080800000000000000
+      internalID: -9162663135938015489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_197
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 2812
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4117d7269b11efa90800000000000000
+      internalID: -7278360459865132780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_198
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 2812
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec104fe0f1af0bb10800000000000000
+      internalID: 1995369646226932174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_199
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2811
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbc4cde43659c310800000000000000
+      internalID: 1425765542366858190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_200
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 2811
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf5a3444bd1e9870800000000000000
+      internalID: 8691416990947631023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_201
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 2811
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62635f8c456a0be70800000000000000
+      internalID: 9128979327758972454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_202
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 2811
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9855b0ba5ab33f350800000000000000
+      internalID: 6049244307213997449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_203
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 2811
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6575dad3a9b96770800000000000000
+      internalID: 8604612676470273386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_204
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 2808
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dd7a6214282b510800000000000000
+      internalID: 1563455236984003953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_205
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 2808
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42565d8980a1a5940800000000000000
+      internalID: 5285565736898880804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_206
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 2808
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6e15f9509480aa0800000000000000
+      internalID: -6194620998951508267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_207
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 2788
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b7ec7f45e02ec00800000000000000
+      internalID: 928320231289289523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_208
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 2812
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a357803378f22800800000000000000
+      internalID: 586304075130688419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_209
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 2812
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd29a8b9f767a640800000000000000
+      internalID: 5091152226008247752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_210
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdc8a5cc02fcb0a0800000000000000
+      internalID: -6864345595349774921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_211
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fa82c04228882c0800000000000000
+      internalID: -4429147142184456433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_212
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed92605c5e19245f0800000000000000
+      internalID: -773895769915250210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_213
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 2679
+        width: 44
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4323c240c92265a0800000000000000
+      internalID: -6529610604003253426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_214
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 2679
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a728921a3f4c62c50800000000000000
+      internalID: 6640211251264324218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_215
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 2679
+        width: 42
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1a5498fe533ce60800000000000000
+      internalID: 7981282267547148793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_216
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 2679
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b343e50ec8bb46320800000000000000
+      internalID: 2550369502732629051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_217
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 2679
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f60166b69f9bb6c0800000000000000
+      internalID: -4126529163901204744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_218
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 2680
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2976a638c42101d00800000000000000
+      internalID: 941272441952036754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_219
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 2680
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218adff3131310d90800000000000000
+      internalID: -7133366247181408238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_220
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 2656
+        width: 47
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4227a66d77a2a60800000000000000
+      internalID: 7650058679834780884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_221
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa457873be79dbb0800000000000000
+      internalID: -4910754609385616726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_222
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c37336023b690e0800000000000000
+      internalID: -2263424811022205931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_223
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 2676
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d2d28757bdf7610800000000000000
+      internalID: 1621255688450551138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_224
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2436
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17443465cecca76c0800000000000000
+      internalID: -4144775191609523087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_225
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 2435
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d78f1654375c3b0800000000000000
+      internalID: -5492857428674839247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_226
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 2436
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3bb91832785a8a0800000000000000
+      internalID: -6294476317612330049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_227
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 2436
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186ba4f773e315420800000000000000
+      internalID: 2616941266558695041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_228
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2435
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5b91d5cd7b813f0800000000000000
+      internalID: -929791165969353282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_229
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2437
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0dd31c9658573c0800000000000000
+      internalID: -4362433974778343228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_230
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 2436
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0105f2db29185a70800000000000000
+      internalID: 8815823946591305995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_231
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2175
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e398af36da01dd60800000000000000
+      internalID: 7913117935573963752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_232
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2176
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85f079aaaf896290800000000000000
+      internalID: -7896622508467489395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_233
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 2176
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0388c5e83788f7b0800000000000000
+      internalID: -5190249892101455091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_234
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 2175
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bcf77b56f26ca60800000000000000
+      internalID: 7693889127325879162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_235
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 2176
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99f74480514c03e0800000000000000
+      internalID: -2086220713306883683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_236
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2176
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453d3ba2995ca1970800000000000000
+      internalID: 8726504489620853588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_237
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2175
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf33825d729d0e10800000000000000
+      internalID: 2165548062787977137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_238
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1916
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f68c1f9dfafdb300800000000000000
+      internalID: 269647519915214578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_239
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1916
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d717317edf621b0800000000000000
+      internalID: -5681574710975824574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_240
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1915
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a88428f9df46870800000000000000
+      internalID: 8675337643749837383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_241
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1916
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b7c5bb84ad04fb0800000000000000
+      internalID: -4665489208039933147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_242
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1916
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c6ae101dd256ab0800000000000000
+      internalID: -5015552234303624094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_243
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1915
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec1b3e0cf242abe0800000000000000
+      internalID: -1467536878231413523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_244
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 1916
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6c7c36e2af74cd0800000000000000
+      internalID: -2573813584869472551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_245
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1656
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584580224b1ee7860800000000000000
+      internalID: 7529703790791382149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_246
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1656
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250fc3975cc8fd380800000000000000
+      internalID: -8944275555164032942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_247
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1655
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328074f8ae17e6aa0800000000000000
+      internalID: -6165865587583547357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_248
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1656
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079fb7b59b77c23c0800000000000000
+      internalID: -4382996699350828688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_249
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1656
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4392f544909af9b0800000000000000
+      internalID: -5045561466012134582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_250
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 1655
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8501f4a6e3996e70800000000000000
+      internalID: 9108974340152558989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_251
+      rect:
+        serializedVersion: 2
+        x: 1702
+        y: 1656
+        width: 67
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1da44bde214441d0800000000000000
+      internalID: -3367494951863276262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_252
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1395
+        width: 63
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c354cb8922bbf7360800000000000000
+      internalID: 7169654889062876476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_253
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1396
+        width: 71
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16faea335e9e229c0800000000000000
+      internalID: -3953340352254005407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_254
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1397
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5c9b497394863c0800000000000000
+      internalID: -4366159335668464147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_255
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1416
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4227ab8be073becb0800000000000000
+      internalID: -4833709238683799004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_256
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1381
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9910871751e2d2f90800000000000000
+      internalID: -6976869578094149223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_257
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1384
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd593e53ebbb15d40800000000000000
+      internalID: 5571440639656302044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_258
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1397
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d904e77d541821c00800000000000000
+      internalID: 869899815004029085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_259
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1124
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a264fc4ff8f6f1a0800000000000000
+      internalID: -6775954813940899165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_260
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 1121
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b522938d1dfa40f0800000000000000
+      internalID: -1131814053126986319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_261
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1156
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b8d4aa3d0333240800000000000000
+      internalID: 4770210115968928567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_262
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1137
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8244d477d8d5c8860800000000000000
+      internalID: 7533499138857321512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_263
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1124
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdc9c92fae3c86a0800000000000000
+      internalID: -6445708044632732172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_264
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1121
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18641a3eb9f071810800000000000000
+      internalID: 1735873343587960449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_265
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 1156
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d02f130d3b6a5480800000000000000
+      internalID: -8909691003009556266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_266
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 877
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740107039a2baed80800000000000000
+      internalID: -8220561730079551417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_267
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 896
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694b014745a9d3650800000000000000
+      internalID: 6214292748356334742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_268
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 861
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363f2237b5fe03f0800000000000000
+      internalID: -932537905649338824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_269
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 864
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb893bea9e214a570800000000000000
+      internalID: 8476921193485801660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_270
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 877
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfc549aa59530f50800000000000000
+      internalID: 6846414104455139263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_271
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 896
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dd4cc14073b3dd0800000000000000
+      internalID: -2505348276899488380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_272
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 860
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6f5b60c2229ce20800000000000000
+      internalID: 3371263368550020852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_273
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 636
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b6f0f736f66fbf0800000000000000
+      internalID: -290922652794655844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_274
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 617
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebec04bd6bd6e6380800000000000000
+      internalID: -8976116375172886850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_275
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 604
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76294dad83082b820800000000000000
+      internalID: 2932547289049502311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_276
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 601
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8a4563bf4932be0800000000000000
+      internalID: -1503194043942393683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_277
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 636
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ab2eb18042d4d0800000000000000
+      internalID: -3111353466574102038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_278
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 617
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2a57e718ad6f440800000000000000
+      internalID: 4969399488557195944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_279
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 604
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54a1ca987ad73250800000000000000
+      internalID: 5924444046356489307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_280
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 341
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20dc0a83693a6b00800000000000000
+      internalID: 822532981629177900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_281
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 344
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c16e98780fe82aa0800000000000000
+      internalID: -6185431268530953792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_282
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 357
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7639fdba9e986fd50800000000000000
+      internalID: 6770750726502060903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_283
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 376
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b0c7b2bcc6d9f60800000000000000
+      internalID: 8042704129417284465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_284
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 341
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b394faf4da1db13b0800000000000000
+      internalID: -5540604374252828357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_285
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 344
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8423a574301c9bbb0800000000000000
+      internalID: -4919688898099400120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_286
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 357
+        width: 56
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329fb3dba35bf04a0800000000000000
+      internalID: -6624877262951155421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_287
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 116
+        width: 57
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf211ad8423fb4f0800000000000000
+      internalID: -810874119425806406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_288
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 82
+        width: 65
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cf252f2cfde65f0800000000000000
+      internalID: -761425258596860908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_289
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 84
+        width: 65
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14f68227052ba390800000000000000
+      internalID: -7806104816542354404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_source_290
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 85
+        width: 57
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8743a04498a033720800000000000000
+      internalID: 2824612975959749752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Civil_cars_source_0: 1938967645812244502
+      Civil_cars_source_1: 5012734919242548070
+      Civil_cars_source_10: 4949359684208823118
+      Civil_cars_source_100: -384577733252420063
+      Civil_cars_source_101: -2380597280629695154
+      Civil_cars_source_102: 4839288597852489583
+      Civil_cars_source_103: 6994082707141530628
+      Civil_cars_source_104: 6543551164371669378
+      Civil_cars_source_105: 1384354629721362258
+      Civil_cars_source_106: 3179709120671267174
+      Civil_cars_source_107: -7441640127200296897
+      Civil_cars_source_108: -2664159135702833615
+      Civil_cars_source_109: -4499894478522668100
+      Civil_cars_source_11: 8992926247251237398
+      Civil_cars_source_110: 5369298363664225341
+      Civil_cars_source_111: 7221422811749180578
+      Civil_cars_source_112: 9139218774597110244
+      Civil_cars_source_113: 1146277978088137970
+      Civil_cars_source_114: 7927300645619948914
+      Civil_cars_source_115: -4483487434957385474
+      Civil_cars_source_116: -527386798273855919
+      Civil_cars_source_117: 6352234881236374038
+      Civil_cars_source_118: 6868752766187228544
+      Civil_cars_source_119: 3807958307503550155
+      Civil_cars_source_12: -1705047011671673865
+      Civil_cars_source_120: 2511725147164113682
+      Civil_cars_source_121: -5389883154093693849
+      Civil_cars_source_122: -1586031821182363771
+      Civil_cars_source_123: 3051510656358844967
+      Civil_cars_source_124: -7984067003852769942
+      Civil_cars_source_125: 5704588919026843415
+      Civil_cars_source_126: 5493691704150724710
+      Civil_cars_source_127: 6674489965896716742
+      Civil_cars_source_128: -1928811223004073031
+      Civil_cars_source_129: 6157649796221113540
+      Civil_cars_source_13: -1047092734011911050
+      Civil_cars_source_130: -7873927660412191188
+      Civil_cars_source_131: -7679103108563711693
+      Civil_cars_source_132: -8806651266647765927
+      Civil_cars_source_133: 3626486503839430718
+      Civil_cars_source_134: -8843477435623660168
+      Civil_cars_source_135: -6290156889916463196
+      Civil_cars_source_136: 8832137312423540294
+      Civil_cars_source_137: -5226847008343789133
+      Civil_cars_source_138: -2652423810383746290
+      Civil_cars_source_139: -3914250017665452458
+      Civil_cars_source_14: 6388734940969930
+      Civil_cars_source_140: 2054793839865006893
+      Civil_cars_source_141: 31937632990260576
+      Civil_cars_source_142: -1482702777119249796
+      Civil_cars_source_143: 8937014519455683146
+      Civil_cars_source_144: 2059676205306626352
+      Civil_cars_source_145: -5846790636951856122
+      Civil_cars_source_146: 1974504246273041291
+      Civil_cars_source_147: -1476877256234544842
+      Civil_cars_source_148: 4782373765774229707
+      Civil_cars_source_149: -5125417966980451610
+      Civil_cars_source_15: -3964166282407960765
+      Civil_cars_source_150: -7122829598914908307
+      Civil_cars_source_151: -7227522679099828525
+      Civil_cars_source_152: -4268789493290158143
+      Civil_cars_source_153: 2396723031540389188
+      Civil_cars_source_154: -3529962337320275011
+      Civil_cars_source_155: 2055388498016731810
+      Civil_cars_source_156: 2005113029570899922
+      Civil_cars_source_157: -9144233229777127309
+      Civil_cars_source_158: -5142572962183682195
+      Civil_cars_source_159: -2347240145986677310
+      Civil_cars_source_16: -6305520950743362753
+      Civil_cars_source_160: 7510807025830219305
+      Civil_cars_source_161: -2703079800237998404
+      Civil_cars_source_162: 4032794590930124277
+      Civil_cars_source_163: -7200401193430132176
+      Civil_cars_source_164: -9081668564932647727
+      Civil_cars_source_165: 2387519530893566940
+      Civil_cars_source_166: -6591363140479560327
+      Civil_cars_source_167: 3461399510168379993
+      Civil_cars_source_168: 3389914768384386947
+      Civil_cars_source_169: 8578458546841022873
+      Civil_cars_source_17: 6490520578611350592
+      Civil_cars_source_170: -8144388576497875547
+      Civil_cars_source_171: 8486863780795886138
+      Civil_cars_source_172: -2092431849311700417
+      Civil_cars_source_173: 5774461583516145988
+      Civil_cars_source_174: -4009302346595773530
+      Civil_cars_source_175: 7741181435323696372
+      Civil_cars_source_176: -3295869383301256449
+      Civil_cars_source_177: -512985083986556972
+      Civil_cars_source_178: -5361178451304481330
+      Civil_cars_source_179: 8083217804227735135
+      Civil_cars_source_18: 7732738290273827706
+      Civil_cars_source_180: -9183814088882976056
+      Civil_cars_source_181: 3034109860576467948
+      Civil_cars_source_182: -5479389960602041041
+      Civil_cars_source_183: -9151961652277785187
+      Civil_cars_source_184: -5692102108828359815
+      Civil_cars_source_185: 5258852030655988817
+      Civil_cars_source_186: -2419800277779744759
+      Civil_cars_source_187: -3394573001727053610
+      Civil_cars_source_188: -7918135141886277635
+      Civil_cars_source_189: 8155741420094690808
+      Civil_cars_source_19: -2580067552422847812
+      Civil_cars_source_190: 2085063458800805767
+      Civil_cars_source_191: -5370795889799664984
+      Civil_cars_source_192: -5772746513649861384
+      Civil_cars_source_193: 6236826831577556200
+      Civil_cars_source_194: 343575884688028744
+      Civil_cars_source_195: -2470169494245095358
+      Civil_cars_source_196: -9162663135938015489
+      Civil_cars_source_197: -7278360459865132780
+      Civil_cars_source_198: 1995369646226932174
+      Civil_cars_source_199: 1425765542366858190
+      Civil_cars_source_2: -4143905846888453297
+      Civil_cars_source_20: 7435621486417532286
+      Civil_cars_source_200: 8691416990947631023
+      Civil_cars_source_201: 9128979327758972454
+      Civil_cars_source_202: 6049244307213997449
+      Civil_cars_source_203: 8604612676470273386
+      Civil_cars_source_204: 1563455236984003953
+      Civil_cars_source_205: 5285565736898880804
+      Civil_cars_source_206: -6194620998951508267
+      Civil_cars_source_207: 928320231289289523
+      Civil_cars_source_208: 586304075130688419
+      Civil_cars_source_209: 5091152226008247752
+      Civil_cars_source_21: 4394134063134980755
+      Civil_cars_source_210: -6864345595349774921
+      Civil_cars_source_211: -4429147142184456433
+      Civil_cars_source_212: -773895769915250210
+      Civil_cars_source_213: -6529610604003253426
+      Civil_cars_source_214: 6640211251264324218
+      Civil_cars_source_215: 7981282267547148793
+      Civil_cars_source_216: 2550369502732629051
+      Civil_cars_source_217: -4126529163901204744
+      Civil_cars_source_218: 941272441952036754
+      Civil_cars_source_219: -7133366247181408238
+      Civil_cars_source_22: 6646405697819088466
+      Civil_cars_source_220: 7650058679834780884
+      Civil_cars_source_221: -4910754609385616726
+      Civil_cars_source_222: -2263424811022205931
+      Civil_cars_source_223: 1621255688450551138
+      Civil_cars_source_224: -4144775191609523087
+      Civil_cars_source_225: -5492857428674839247
+      Civil_cars_source_226: -6294476317612330049
+      Civil_cars_source_227: 2616941266558695041
+      Civil_cars_source_228: -929791165969353282
+      Civil_cars_source_229: -4362433974778343228
+      Civil_cars_source_23: 7031825311736335134
+      Civil_cars_source_230: 8815823946591305995
+      Civil_cars_source_231: 7913117935573963752
+      Civil_cars_source_232: -7896622508467489395
+      Civil_cars_source_233: -5190249892101455091
+      Civil_cars_source_234: 7693889127325879162
+      Civil_cars_source_235: -2086220713306883683
+      Civil_cars_source_236: 8726504489620853588
+      Civil_cars_source_237: 2165548062787977137
+      Civil_cars_source_238: 269647519915214578
+      Civil_cars_source_239: -5681574710975824574
+      Civil_cars_source_24: 8636392146512658683
+      Civil_cars_source_240: 8675337643749837383
+      Civil_cars_source_241: -4665489208039933147
+      Civil_cars_source_242: -5015552234303624094
+      Civil_cars_source_243: -1467536878231413523
+      Civil_cars_source_244: -2573813584869472551
+      Civil_cars_source_245: 7529703790791382149
+      Civil_cars_source_246: -8944275555164032942
+      Civil_cars_source_247: -6165865587583547357
+      Civil_cars_source_248: -4382996699350828688
+      Civil_cars_source_249: -5045561466012134582
+      Civil_cars_source_25: 6746536940246905016
+      Civil_cars_source_250: 9108974340152558989
+      Civil_cars_source_251: -3367494951863276262
+      Civil_cars_source_252: 7169654889062876476
+      Civil_cars_source_253: -3953340352254005407
+      Civil_cars_source_254: -4366159335668464147
+      Civil_cars_source_255: -4833709238683799004
+      Civil_cars_source_256: -6976869578094149223
+      Civil_cars_source_257: 5571440639656302044
+      Civil_cars_source_258: 869899815004029085
+      Civil_cars_source_259: -6775954813940899165
+      Civil_cars_source_26: -2184088717594328228
+      Civil_cars_source_260: -1131814053126986319
+      Civil_cars_source_261: 4770210115968928567
+      Civil_cars_source_262: 7533499138857321512
+      Civil_cars_source_263: -6445708044632732172
+      Civil_cars_source_264: 1735873343587960449
+      Civil_cars_source_265: -8909691003009556266
+      Civil_cars_source_266: -8220561730079551417
+      Civil_cars_source_267: 6214292748356334742
+      Civil_cars_source_268: -932537905649338824
+      Civil_cars_source_269: 8476921193485801660
+      Civil_cars_source_27: 8287087534344881026
+      Civil_cars_source_270: 6846414104455139263
+      Civil_cars_source_271: -2505348276899488380
+      Civil_cars_source_272: 3371263368550020852
+      Civil_cars_source_273: -290922652794655844
+      Civil_cars_source_274: -8976116375172886850
+      Civil_cars_source_275: 2932547289049502311
+      Civil_cars_source_276: -1503194043942393683
+      Civil_cars_source_277: -3111353466574102038
+      Civil_cars_source_278: 4969399488557195944
+      Civil_cars_source_279: 5924444046356489307
+      Civil_cars_source_28: -7459820644861100360
+      Civil_cars_source_280: 822532981629177900
+      Civil_cars_source_281: -6185431268530953792
+      Civil_cars_source_282: 6770750726502060903
+      Civil_cars_source_283: 8042704129417284465
+      Civil_cars_source_284: -5540604374252828357
+      Civil_cars_source_285: -4919688898099400120
+      Civil_cars_source_286: -6624877262951155421
+      Civil_cars_source_287: -810874119425806406
+      Civil_cars_source_288: -761425258596860908
+      Civil_cars_source_289: -7806104816542354404
+      Civil_cars_source_29: 8695482142394391043
+      Civil_cars_source_290: 2824612975959749752
+      Civil_cars_source_3: 6586372128152188592
+      Civil_cars_source_30: -8946963997825508716
+      Civil_cars_source_31: -6471399622483626301
+      Civil_cars_source_32: -3046856040945568792
+      Civil_cars_source_33: 8939067026932139485
+      Civil_cars_source_34: 2401776860351309966
+      Civil_cars_source_35: 2943382281339112829
+      Civil_cars_source_36: -5476847881539067235
+      Civil_cars_source_37: 2177811285452917469
+      Civil_cars_source_38: 770082384272578164
+      Civil_cars_source_39: 5996701890283131028
+      Civil_cars_source_4: 5129679012991520112
+      Civil_cars_source_40: -1756593703490240357
+      Civil_cars_source_41: -6611810060449519508
+      Civil_cars_source_42: -6587242817240113117
+      Civil_cars_source_43: 6047671086773099793
+      Civil_cars_source_44: 6572081972013760236
+      Civil_cars_source_45: -7445611540480247680
+      Civil_cars_source_46: -4509311631888378698
+      Civil_cars_source_47: -969846780338439425
+      Civil_cars_source_48: 3456957092885057993
+      Civil_cars_source_49: -8443681586391940793
+      Civil_cars_source_5: -9042243178852239570
+      Civil_cars_source_50: 5976947499955674950
+      Civil_cars_source_51: 1775073536079238894
+      Civil_cars_source_52: 7054233705399996209
+      Civil_cars_source_53: 7221994574300883139
+      Civil_cars_source_54: 1975633394346966579
+      Civil_cars_source_55: 1651418318756326081
+      Civil_cars_source_56: -781470440635932794
+      Civil_cars_source_57: 5128486325843787108
+      Civil_cars_source_58: -5244145911798864800
+      Civil_cars_source_59: 5706605082040297956
+      Civil_cars_source_6: -3485098345651737266
+      Civil_cars_source_60: 4941881163747615455
+      Civil_cars_source_61: 2487794183497075135
+      Civil_cars_source_62: -3384905989710895433
+      Civil_cars_source_63: -8132356046469413867
+      Civil_cars_source_64: 1557619668462041041
+      Civil_cars_source_65: -1544033217613935235
+      Civil_cars_source_66: -3789406471474600801
+      Civil_cars_source_67: -1934082810964978029
+      Civil_cars_source_68: -83292461729886661
+      Civil_cars_source_69: 3048263537541704427
+      Civil_cars_source_7: 7589013312185196321
+      Civil_cars_source_70: 1278932944147839610
+      Civil_cars_source_71: 3933677165733637939
+      Civil_cars_source_72: -8265725303855095023
+      Civil_cars_source_73: 2715797948076865610
+      Civil_cars_source_74: -3183552952158152776
+      Civil_cars_source_75: 7177026821928405316
+      Civil_cars_source_76: 5656965564095572971
+      Civil_cars_source_77: -7098090227417868735
+      Civil_cars_source_78: -6849149413403267790
+      Civil_cars_source_79: -8684652862456688486
+      Civil_cars_source_8: -6049262670641302506
+      Civil_cars_source_80: -3253582946311385925
+      Civil_cars_source_81: 9210820817444882915
+      Civil_cars_source_82: -2962471574875135652
+      Civil_cars_source_83: 5230070836983764846
+      Civil_cars_source_84: -6477840857921374619
+      Civil_cars_source_85: 5964018532190822220
+      Civil_cars_source_86: -8029906125131955980
+      Civil_cars_source_87: 4710688102682864368
+      Civil_cars_source_88: -3138281925686774518
+      Civil_cars_source_89: -8732088296960876075
+      Civil_cars_source_9: -6764844708876965534
+      Civil_cars_source_90: 5605801589955998382
+      Civil_cars_source_91: 1276511580009953141
+      Civil_cars_source_92: -897136031669018556
+      Civil_cars_source_93: 3823744115483776865
+      Civil_cars_source_94: -253111871615768494
+      Civil_cars_source_95: -2058974752419073070
+      Civil_cars_source_96: 8236478692247279154
+      Civil_cars_source_97: -6691954062176796064
+      Civil_cars_source_98: 2651814579458733567
+      Civil_cars_source_99: -4052753836391723158
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

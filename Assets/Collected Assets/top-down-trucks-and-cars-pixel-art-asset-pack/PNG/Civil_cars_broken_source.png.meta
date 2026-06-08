@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 2c28b7833e37d1c4c90d16c3157ee222
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1465585253655070959
+    second: Civil_cars_broken_source_0
+  - first:
+      213: 3085906996885177002
+    second: Civil_cars_broken_source_1
+  - first:
+      213: 1440900161863155898
+    second: Civil_cars_broken_source_2
+  - first:
+      213: 7714513255575556869
+    second: Civil_cars_broken_source_3
+  - first:
+      213: 3758730487672422562
+    second: Civil_cars_broken_source_4
+  - first:
+      213: -6982806313296705971
+    second: Civil_cars_broken_source_5
+  - first:
+      213: -2603158456740504487
+    second: Civil_cars_broken_source_6
+  - first:
+      213: -6230683170155384636
+    second: Civil_cars_broken_source_7
+  - first:
+      213: 647042624105734596
+    second: Civil_cars_broken_source_8
+  - first:
+      213: -4091558667268697826
+    second: Civil_cars_broken_source_9
+  - first:
+      213: -2138662218466366898
+    second: Civil_cars_broken_source_10
+  - first:
+      213: 1874735111765989524
+    second: Civil_cars_broken_source_11
+  - first:
+      213: -3447149620393891687
+    second: Civil_cars_broken_source_12
+  - first:
+      213: -1591170258251022401
+    second: Civil_cars_broken_source_13
+  - first:
+      213: -4434398726464969271
+    second: Civil_cars_broken_source_14
+  - first:
+      213: -8846837575399358907
+    second: Civil_cars_broken_source_15
+  - first:
+      213: -5049495930924927600
+    second: Civil_cars_broken_source_16
+  - first:
+      213: -555190693485927560
+    second: Civil_cars_broken_source_17
+  - first:
+      213: 2184050306417442454
+    second: Civil_cars_broken_source_18
+  - first:
+      213: -8288194330911376965
+    second: Civil_cars_broken_source_19
+  - first:
+      213: 3531129562845661611
+    second: Civil_cars_broken_source_20
+  - first:
+      213: 4395425200589886790
+    second: Civil_cars_broken_source_21
+  - first:
+      213: -8210507227096147144
+    second: Civil_cars_broken_source_22
+  - first:
+      213: 2140132055725512621
+    second: Civil_cars_broken_source_23
+  - first:
+      213: -5327069711869322429
+    second: Civil_cars_broken_source_24
+  - first:
+      213: 2916016039982824033
+    second: Civil_cars_broken_source_25
+  - first:
+      213: -375979623261137496
+    second: Civil_cars_broken_source_26
+  - first:
+      213: 1804218091504431702
+    second: Civil_cars_broken_source_27
+  - first:
+      213: 3648627818847011759
+    second: Civil_cars_broken_source_28
+  - first:
+      213: -3194897382678761184
+    second: Civil_cars_broken_source_29
+  - first:
+      213: 3662913193901546485
+    second: Civil_cars_broken_source_30
+  - first:
+      213: -2117770168605302115
+    second: Civil_cars_broken_source_31
+  - first:
+      213: 1038126380605428452
+    second: Civil_cars_broken_source_32
+  - first:
+      213: -3378484640682631056
+    second: Civil_cars_broken_source_33
+  - first:
+      213: 7698179448150834148
+    second: Civil_cars_broken_source_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 864
+        width: 68
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117b6df0af139abe0800000000000000
+      internalID: -1465585253655070959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_1
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 861
+        width: 70
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2cb37501853da20800000000000000
+      internalID: 3085906996885177002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 865
+        width: 68
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab008a0201b1ff310800000000000000
+      internalID: 1440900161863155898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_3
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 849
+        width: 66
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5039f95cee47f0b60800000000000000
+      internalID: 7714513255575556869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_4
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 605
+        width: 63
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a04524c671b92430800000000000000
+      internalID: 3758730487672422562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_5
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 620
+        width: 59
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46489097a6181f90800000000000000
+      internalID: -6982806313296705971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_6
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 592
+        width: 67
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c9debfc29bfdbd0800000000000000
+      internalID: -2603158456740504487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_7
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 596
+        width: 70
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c032e61baa2889a0800000000000000
+      internalID: -6230683170155384636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 449
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1eb54a6d1caf800800000000000000
+      internalID: 647042624105734596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_9
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 453
+        width: 55
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1157c3f11dd737c0800000000000000
+      internalID: -4091558667268697826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_10
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 453
+        width: 51
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a63cd1b02f152e0800000000000000
+      internalID: -2138662218466366898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 453
+        width: 52
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49893c0c6a5640a10800000000000000
+      internalID: 1874735111765989524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_12
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 432
+        width: 50
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998accc1fa34920d0800000000000000
+      internalID: -3447149620393891687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_13
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 457
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbff7cb94170be9e0800000000000000
+      internalID: -1591170258251022401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_14
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 458
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c56c9c4ad9d572c0800000000000000
+      internalID: -4434398726464969271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_15
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 456
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e3eb40918b93580800000000000000
+      internalID: -8846837575399358907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_16
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 324
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095707644369ce9b0800000000000000
+      internalID: -5049495930924927600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_17
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 324
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8732b2c71019b48f0800000000000000
+      internalID: -555190693485927560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_18
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 325
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e389d9e2e4f4e10800000000000000
+      internalID: 2184050306417442454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_19
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 324
+        width: 43
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9fe943b2b6afc80800000000000000
+      internalID: -8288194330911376965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_20
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 304
+        width: 58
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9cb41f0a7110130800000000000000
+      internalID: 3531129562845661611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_21
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 333
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645d5f59eefaffc30800000000000000
+      internalID: 4395425200589886790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_22
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 324
+        width: 43
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b18279d2b6e0e80800000000000000
+      internalID: -8210507227096147144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_23
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 317
+        width: 61
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da712f904c643bd10800000000000000
+      internalID: 2140132055725512621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_24
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 185
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b594232527216b0800000000000000
+      internalID: -5327069711869322429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_25
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 186
+        width: 56
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a748e7325c77820800000000000000
+      internalID: 2916016039982824033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_26
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 194
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a51cb0568048caf0800000000000000
+      internalID: -375979623261137496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_27
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 200
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65274798bced90910800000000000000
+      internalID: 1804218091504431702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_28
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 205
+        width: 61
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa30cf38ba782a230800000000000000
+      internalID: 3648627818847011759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_29
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 207
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0217b9bf1c179a3d0800000000000000
+      internalID: -3194897382678761184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_30
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 207
+        width: 68
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbd795942845d230800000000000000
+      internalID: 3662913193901546485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_31
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 209
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92ac58804b2c92e0800000000000000
+      internalID: -2117770168605302115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_32
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 76
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2d2f3617a286e00800000000000000
+      internalID: 1038126380605428452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_33
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 76
+        width: 60
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070aff88e163d11d0800000000000000
+      internalID: -3378484640682631056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Civil_cars_broken_source_34
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 74
+        width: 66
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb3e30eb6d65da60800000000000000
+      internalID: 7698179448150834148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Civil_cars_broken_source_0: -1465585253655070959
+      Civil_cars_broken_source_1: 3085906996885177002
+      Civil_cars_broken_source_10: -2138662218466366898
+      Civil_cars_broken_source_11: 1874735111765989524
+      Civil_cars_broken_source_12: -3447149620393891687
+      Civil_cars_broken_source_13: -1591170258251022401
+      Civil_cars_broken_source_14: -4434398726464969271
+      Civil_cars_broken_source_15: -8846837575399358907
+      Civil_cars_broken_source_16: -5049495930924927600
+      Civil_cars_broken_source_17: -555190693485927560
+      Civil_cars_broken_source_18: 2184050306417442454
+      Civil_cars_broken_source_19: -8288194330911376965
+      Civil_cars_broken_source_2: 1440900161863155898
+      Civil_cars_broken_source_20: 3531129562845661611
+      Civil_cars_broken_source_21: 4395425200589886790
+      Civil_cars_broken_source_22: -8210507227096147144
+      Civil_cars_broken_source_23: 2140132055725512621
+      Civil_cars_broken_source_24: -5327069711869322429
+      Civil_cars_broken_source_25: 2916016039982824033
+      Civil_cars_broken_source_26: -375979623261137496
+      Civil_cars_broken_source_27: 1804218091504431702
+      Civil_cars_broken_source_28: 3648627818847011759
+      Civil_cars_broken_source_29: -3194897382678761184
+      Civil_cars_broken_source_3: 7714513255575556869
+      Civil_cars_broken_source_30: 3662913193901546485
+      Civil_cars_broken_source_31: -2117770168605302115
+      Civil_cars_broken_source_32: 1038126380605428452
+      Civil_cars_broken_source_33: -3378484640682631056
+      Civil_cars_broken_source_34: 7698179448150834148
+      Civil_cars_broken_source_4: 3758730487672422562
+      Civil_cars_broken_source_5: -6982806313296705971
+      Civil_cars_broken_source_6: -2603158456740504487
+      Civil_cars_broken_source_7: -6230683170155384636
+      Civil_cars_broken_source_8: 647042624105734596
+      Civil_cars_broken_source_9: -4091558667268697826
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
